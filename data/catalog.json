@@ -1,0 +1,47 @@
+{
+    "sellers": [
+        {"id": "sport", "name": "ООО «СпортПит»"},
+        {"id": "merch", "name": "ИП «Мерч»"}
+    ],
+    "categories": [
+        {"id": "protein", "name": "Протеин", "parent_id": null, "hidden": false},
+        {"id": "whey", "name": "Сывороточный протеин", "parent_id": "protein", "hidden": false},
+        {"id": "vitamins", "name": "Витамины", "parent_id": null, "hidden": false},
+        {"id": "merch", "name": "Мерч", "parent_id": null, "hidden": false},
+        {"id": "sale", "name": "Распродажа", "parent_id": "merch", "hidden": true}
+    ],
+    "products": [
+        {"id": 1, "name": "Whey Protein 900 г", "price": 3490, "seller_id": "sport", "category_ids": ["whey"]},
+        {"id": 2, "name": "Gainer 3 кг", "price": 4990, "seller_id": "sport", "category_ids": ["whey"]},
+        {"id": 3, "name": "Протеиновый батончик", "price": 190, "seller_id": "sport", "category_ids": ["protein"]},
+        {"id": 4, "name": "Мультивитамины 60 капс", "price": 1290, "seller_id": "sport", "category_ids": ["vitamins"]},
+        {"id": 5, "name": "Омега-3 90 капс", "price": 990, "seller_id": "sport", "category_ids": ["vitamins"]},
+        {"id": 6, "name": "Шейкер 600 мл", "price": 590, "seller_id": "merch", "category_ids": ["merch"]},
+        {"id": 7, "name": "Футболка", "price": 1490, "seller_id": "merch", "category_ids": ["merch"]},
+        {"id": 8, "name": "Худи оверсайз", "price": 3490, "seller_id": "merch", "category_ids": ["merch", "sale"]},
+        {"id": 9, "name": "Витамин D3 2000 МЕ", "price": 490, "seller_id": "sport", "category_ids": ["vitamins"]},
+        {"id": 10, "name": "Коллаген 300 г", "price": 1590, "seller_id": "sport", "category_ids": ["protein", "vitamins"]}
+    ],
+    "category_discounts": [
+        {"category_id": "protein", "percent": 10, "from": "2026-12-01", "to": "2026-12-31"},
+        {"category_id": "whey", "percent": 15, "from": "2026-06-01", "to": "2026-06-30"},
+        {"category_id": "vitamins", "percent": 20, "from": "2026-12-01", "to": "2026-12-31"},
+        {"category_id": "sale", "percent": 50, "from": "2026-12-01", "to": "2026-12-31"}
+    ],
+    "promocodes": [
+        {"code": "WELCOME10", "percent": 10, "from": "2026-01-01", "to": "2026-12-31", "min_order_sum": 0},
+        {"code": "BIGORDER", "percent": 15, "from": "2026-01-01", "to": "2026-12-31", "min_order_sum": 10000},
+        {"code": "SUMMER", "percent": 20, "from": "2026-06-01", "to": "2026-08-31", "min_order_sum": 0},
+        {"code": "NEWYEAR", "percent": 15, "from": "2026-12-20", "to": "2027-01-10", "min_order_sum": 0}
+    ],
+    "gift": {
+        "threshold": 5000,
+        "product_id": 3,
+        "qty": 1
+    },
+    "delivery": {
+        "standard_price": 350,
+        "express_price": 990,
+        "free_threshold": 5000
+    }
+}
